@@ -1,69 +1,72 @@
-import Image from "next/image";
+import Link from "next/link";
+import { db } from "@/lib/supabase";
+import { STAGE_HELP } from "@/lib/format";
+import { Card, ErrorBox, PageTitle, StageBadge } from "./ui";
 
-export default function Home() {
+export const dynamic = "force-dynamic";
+
+export default async function Overview() {
+  const supabase = db();
+  const [{ data: summary, error }, { data: stages }] = await Promise.all([
+    supabase.from("resolution_summary").select("*").single(),
+    supabase.from("contact_profile").select("lifecycle_stage").is("merged_into", null),
+  ]);
+  if (error) return <ErrorBox message={error.message} />;
+
+  const counts: Record<string, number> = {};
+  for (const s of stages ?? []) counts[s.lifecycle_stage] = (counts[s.lifecycle_stage] ?? 0) + 1;
+
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert h-5 w-[100px]"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the{" "}
-            <code className="rounded bg-black/[.06] px-1.5 py-0.5 font-mono text-[0.9em] dark:bg-white/[.08]">
-              page.tsx
-            </code>{" "}
-            file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert h-[14px] w-4"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
-    </div>
+    <>
+      <PageTitle
+        title="One customer, one record"
+        intro={
+          <>
+            Rumbo Norte is a small travel agency with one office and a website. Customers book online, in the office or by
+            phone, and many first meet us through the newsletter or a travel fair. Each channel kept its own list, so the same
+            traveller appeared up to three times. This CRM joins them under one identifier, so we can see each traveller&apos;s
+            full history, know whom we may email, and contact them at the right moment.
+          </>
+        }
+      />
+
+      <div className="grid gap-4 sm:grid-cols-3">
+        <Card>
+          <div className="text-sm text-neutral-500">Rows arriving from 3 sources</div>
+          <div className="mt-1 text-3xl font-semibold">{summary.source_rows}</div>
+        </Card>
+        <Card>
+          <div className="text-sm text-neutral-500">Real customers after identity resolution</div>
+          <div className="mt-1 text-3xl font-semibold">{summary.active_contacts}</div>
+        </Card>
+        <Card>
+          <div className="text-sm text-neutral-500">Rows waiting for a human to review</div>
+          <div className="mt-1 text-3xl font-semibold">{summary.rows_in_review}</div>
+        </Card>
+      </div>
+
+      <h2 className="mt-10 mb-3 text-lg font-semibold">Lifecycle</h2>
+      <p className="mb-4 max-w-3xl text-sm text-neutral-600">
+        Calculated from the bookings, never typed in. 18 months, not 12, because many people travel once a year: with 12 we
+        would call someone lost who simply has not booked this summer yet.
+      </p>
+      <div className="grid gap-4 sm:grid-cols-4">
+        {["prospect", "first_trip", "repeat", "lapsed"].map((s) => (
+          <Card key={s}>
+            <StageBadge stage={s} />
+            <div className="mt-2 text-2xl font-semibold">{counts[s] ?? 0}</div>
+            <div className="mt-1 text-xs text-neutral-500">{STAGE_HELP[s]}</div>
+          </Card>
+        ))}
+      </div>
+
+      <h2 className="mt-10 mb-3 text-lg font-semibold">Where to go</h2>
+      <ul className="list-inside list-disc space-y-1 text-sm">
+        <li><Link className="underline" href="/contacts">Contacts</Link>: search any traveller and open their single record.</li>
+        <li><Link className="underline" href="/segments">Segments</Link>: audiences saved as rules, with a live count and CSV export.</li>
+        <li><Link className="underline" href="/identity">Identity rule</Link>: how we decide two rows are one person, with the counts per pass.</li>
+        <li><Link className="underline" href="/quality">Data quality</Link>: six numbers that say how usable this base really is.</li>
+      </ul>
+    </>
   );
 }
