@@ -12,16 +12,26 @@ export default async function Contacts({ searchParams }: { searchParams: Promise
   const stage = sp.stage ?? "";
   const page = Math.max(1, Number(sp.page ?? 1) || 1);
 
-  let query = db()
+  const supabase = db();
+
+  // Names are compared on name_norm (lower case, no accents), so "rocio" also finds "Rocío".
+  let nameMatches: number[] = [];
+  if (q) {
+    const folded = q.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+    const { data: hits } = await supabase.from("contact").select("contact_id").is("merged_into", null).ilike("name_norm", `%${folded}%`).limit(500);
+    nameMatches = (hits ?? []).map((h) => h.contact_id);
+  }
+
+  let query = supabase
     .from("contact_profile")
     .select("contact_id, display_name, email_norm, phone_norm, city, lifecycle_stage, bookings_count, consent_email", { count: "exact" })
     .is("merged_into", null)
     .order("contact_id")
     .range((page - 1) * PAGE_SIZE, page * PAGE_SIZE - 1);
   if (q) {
-    // accent-insensitive on names and cities: "garcia" also finds "García" (each vowel/n matches any single character)
-    const loose = q.normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[aeiounAEIOUN]/g, "_");
-    query = query.or(`display_name.ilike.%${loose}%,city.ilike.%${loose}%,email_norm.ilike.%${q}%,phone_norm.ilike.%${q}%`);
+    const ors = [`display_name.ilike.%${q}%`, `email_norm.ilike.%${q}%`, `phone_norm.ilike.%${q}%`, `city.ilike.%${q}%`];
+    if (nameMatches.length) ors.push(`contact_id.in.(${nameMatches.join(",")})`);
+    query = query.or(ors.join(","));
   }
   if (stage) query = query.eq("lifecycle_stage", stage);
 
