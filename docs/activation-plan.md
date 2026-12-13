@@ -45,4 +45,4 @@ Brief row: *first purchase 30 days ago, no second → onboarding sequence. The s
 
 ## Export
 
-The CSV contains only `contact_id, first_name, email, favourite_trip_type, usual_travel_month`. An email campaign does not need phone numbers, cities, spend or travel history, so they stay in the CRM. Exporting everything is the easiest governance mistake to make and the easiest to avoid.
+The CSV contains only `contact_id, first_name, email, favourite_trip_type, usual_travel_month` (for prospects, who have no booking yet, the trip type is the interest they gave when signing up). An email campaign does not need phone numbers, cities, spend or travel history, so they stay in the CRM. Exporting everything is the easiest governance mistake to make and the easiest to avoid.

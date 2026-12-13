@@ -18,7 +18,11 @@ export default async function Contacts({ searchParams }: { searchParams: Promise
     .is("merged_into", null)
     .order("contact_id")
     .range((page - 1) * PAGE_SIZE, page * PAGE_SIZE - 1);
-  if (q) query = query.or(`display_name.ilike.%${q}%,email_norm.ilike.%${q}%,phone_norm.ilike.%${q}%,city.ilike.%${q}%`);
+  if (q) {
+    // accent-insensitive on names and cities: "garcia" also finds "García" (each vowel/n matches any single character)
+    const loose = q.normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[aeiounAEIOUN]/g, "_");
+    query = query.or(`display_name.ilike.%${loose}%,city.ilike.%${loose}%,email_norm.ilike.%${q}%,phone_norm.ilike.%${q}%`);
+  }
   if (stage) query = query.eq("lifecycle_stage", stage);
 
   const { data, count, error } = await query;

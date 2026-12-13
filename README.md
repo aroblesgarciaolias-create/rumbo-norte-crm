@@ -1,6 +1,6 @@
 # Rumbo Norte CRM
 
-**Live app:** _add your Vercel URL here_ · All customer data in this project is invented.
+**Live app:** https://rumbo-norte-crm.vercel.app · All customer data in this project is invented.
 
 ## The business and the problem
 
