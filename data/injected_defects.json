@@ -1,0 +1,74 @@
+{
+  "generated_for": "Rumbo Norte CRM (synthetic data, all people invented)",
+  "reference_date": "2026-12-13",
+  "rows": {
+    "web_bookings": 394,
+    "office_bookings": 172,
+    "newsletter": 148,
+    "total": 714
+  },
+  "real_people_behind_the_rows": 339,
+  "people_in_more_than_one_source": 120,
+  "defects": {
+    "mixed_case_or_spaced_emails": 146,
+    "name_written_differently": 163,
+    "phone_written_differently": 243,
+    "empty_email_in_web_booking": 25,
+    "second_email_same_phone_persons": 12,
+    "family_shared_phone_pairs": 5,
+    "phone_typed_into_name_field": 8,
+    "exact_duplicate_rows": 15,
+    "changed_phone_in_office_persons": 10,
+    "homonym_pairs_same_city": 4,
+    "invalid_newsletter_emails": 3
+  },
+  "notes": {
+    "dates": "web and newsletter use yyyy-mm-dd; the office file uses dd/mm/yyyy",
+    "second_email_same_phone_persons": "true duplicates: one person, two emails, one phone. Expected in pass 3.",
+    "family_shared_phone_pairs": "NOT duplicates: two family members sharing one phone with different emails. Pass 3 will merge them, which is why pass 3 is flagged.",
+    "changed_phone_in_office_persons": "true duplicates that only share name + city. Expected in the pass 4 review queue.",
+    "homonym_pairs_same_city": "NOT duplicates: different people, same name and city. Also land in pass 4, which is why pass 4 never merges.",
+    "phone_typed_into_name_field": "office rows with the phone in the name field and an empty mobile: no usable identifier, they cannot be matched.",
+    "invalid_newsletter_emails": "malformed emails; normalisation returns null instead of guessing."
+  },
+  "family_pairs_person_ids": [
+    [
+      1,
+      331
+    ],
+    [
+      10,
+      332
+    ],
+    [
+      11,
+      333
+    ],
+    [
+      14,
+      334
+    ],
+    [
+      19,
+      335
+    ]
+  ],
+  "homonym_pairs_person_ids": [
+    [
+      30,
+      336
+    ],
+    [
+      31,
+      337
+    ],
+    [
+      32,
+      338
+    ],
+    [
+      33,
+      339
+    ]
+  ]
+}

@@ -1,0 +1,395 @@
+booking_id,full_name,email,phone,city,destination,trip_type,departure_date,nights,travellers,amount_eur,booked_at,marketing_opt_in
+W-0283,Raquel Romero,raquel.romero@yahoo.es,761958076,Valencia,Berlín,ciudad,2025-03-27,4,2,1305,2024-10-21,yes
+W-0316,Cristina Ortiz,cortiz@outlook.es,624709195,Paterna,Egipto,circuito,2023-05-07,12,5,7200,2023-01-15,yes
+W-0315,Jorge Jiménez,jorge_jimenez93@gmail.com,+34 617409318,Paterna,Grecia,circuito,2026-04-05,9,2,2250,2025-12-21,no
+W-0166,Clara Núñez," claranunez21@hotmail.com  ",660069091,Mislata,Japón,circuito,2023-10-05,8,4,5055,2023-07-15,no
+W-0094,"Raquel  Garrido ",,639 626 090,Alzira,Crucero Fiordos,crucero,2025-08-01,7,1,700,2025-04-30,yes
+W-0103,"Alba  Suárez ",alba_suarez70@yahoo.es,621400839,Gandia,Islandia,aventura,2025-04-12,13,3,7370,2024-11-20,yes
+W-0051,María Torres,MTORRES@GMAIL.COM,+34 670550930,Paterna,Japón,circuito,2026-04-10,8,4,5730,2026-02-25,yes
+W-0354,Silvia Hernandez,Silviahernandez8@yahoo.Es,778989090,Paterna,Islandia,aventura,2026-04-15,7,4,4510,2026-03-21,no
+W-0302,Raul Ramirez,raulramirez77@hotmail.com,716-522-016,Valencia,Alpes,nieve,2022-03-05,5,1,730,2021-10-05,no
+W-0153,Pablo Morales,pablo.morales@icloud.com,+34 662300812,Valencia,Andorra,nieve,2024-03-10,4,2,1265,2024-01-19,no
+W-0122,Cristina Castro,cristina_castro77@gmail.com,+34 654819960,Valencia,Roma,ciudad,2026-12-22,3,3,1010,2026-08-15,no
+W-0068,Rocío García," rociogarcia13@gmail.com  ",654251151,Castellón,Grecia,circuito,2026-11-25,11,2,4070,2026-09-26,yes
+W-0064,Victor Hernandez,victor_hernandez74@gmail.com,617240517,Gandia,Crucero Mediterráneo,crucero,2024-08-13,9,1,855,2024-04-18,yes
+W-0058,Álvaro Hernández,,0034696855377,Burjassot,Crucero Fiordos,crucero,2023-06-17,7,4,2550,2023-01-17,no
+W-0136,"Noelia  Romero ",,0034796685593,Mislata,Roma,ciudad,2024-03-16,3,2,930,2023-12-07,yes
+W-0100,ÓSCAR MORALES,Oscar_morales80@gmail.Com,654181354,Torrent,Nueva York,ciudad,2024-12-18,2,2,490,2024-07-04,yes
+W-0125,Adrián Ortiz,adrian_ortiz85@outlook.es,650748836,Torrent,Andorra,nieve,2025-01-20,2,2,520,2024-09-01,no
+W-0067,Ana Gutierrez,ana_gutierrez86@icloud.com,+34 630024130,Valencia,Japón,circuito,2027-01-04,9,3,3940,2026-11-05,no
+W-0305,"Raúl  Ramírez ",raulramirez77@hotmail.com,716522016,Valencia,Sierra Nevada,nieve,2025-03-28,2,1,285,2024-10-29,no
+W-0253,Joaquín Romero,joaquinromero44@icloud.com,0034622318019,Alzira,Crucero Caribe,crucero,2023-08-04,8,1,1130,2023-02-17,yes
+W-0082,Cristina Gil," cristina_gil99@gmail.com  ",642 855 235,Gandia,Japón,circuito,2024-09-16,10,4,5720,2024-04-23,yes
+W-0102,Silvia Núñez,snunez@outlook.es,651921549,Valencia,Berlín,ciudad,2024-03-22,4,6,3310,2024-02-29,yes
+W-0300,Laura Álvarez,laura.alvarez@gmail.com,640186491,Valencia,París,ciudad,2023-10-03,5,3,1350,2023-05-08,yes
+W-0352,Iván Hernández,ivanhernandez95@hotmail.com,670609229,Castellón,Andorra,nieve,2026-03-16,4,3,2030,2025-12-28,no
+W-0201,"Joaquín  Díaz ",joaquin_diaz99@outlook.es,675029384,Gandia,Turquía,circuito,2025-10-06,7,4,4620,2025-06-29,no
+W-0280,Hector Navarro,hectornavarro85@yahoo.es,0034736837342,Sagunto,París,ciudad,2026-05-14,4,3,1730,2025-12-19,yes
+W-0009,Nuria Pérez,nuriaperez99@yahoo.es,766 297 125,Paterna,Lisboa,ciudad,2024-11-05,4,4,1790,2024-08-14,yes
+W-0362,Pablo Ramos," pablo.ramos@yahoo.es  ",766047009,Torrent,Turquía,circuito,2024-04-18,7,2,2225,2024-01-22,yes
+W-0328,Iván Rubio,ivanrubio61@gmail.com,0034628846216,Valencia,Baqueira,nieve,2023-12-21,3,2,1070,2023-11-13,yes
+W-0109,Irene Rubio,,698936082,Sagunto,Budapest,ciudad,2025-05-26,5,5,2400,2025-03-10,yes
+W-0028,Marcos Blanco,mblancowork@outlook.es,658261200,Torrent,Crucero Caribe,crucero,2027-08-16,8,1,950,2026-10-27,yes
+W-0246,Pablo Iglesias,pablo.iglesias@gmail.com,681473668,Valencia,Praga,ciudad,2026-03-25,2,2,490,2025-11-03,yes
+W-0133,"Carlos  Romero ",carlos_romero97@gmail.com,690450191,Valencia,Marruecos,aventura,2026-04-23,9,2,2195,2026-02-14,yes
+W-0128,Adrián Núñez,adriannunez66@gmail.com,640 605 041,Alzira,París,ciudad,2026-10-23,5,4,3240,2026-05-09,no
+W-0325,Carlos Navarro,cnavarro@gmail.com,+34 679066956,Valencia,Noruega,aventura,2022-05-22,8,1,1255,2022-02-13,yes
+W-0181,Jorge Vázquez," jorgevazquez11@icloud.com  ",+34 660901448,Paterna,Grecia,circuito,2025-10-13,10,2,3560,2025-08-22,no
+W-0311,Víctor Vázquez,VVAZQUEZ@GMAIL.COM,651729849,Burjassot,Crucero Caribe,crucero,2026-08-11,8,3,2255,2026-03-18,yes
+W-0378,ANA JIMÉNEZ,Anajimenez57@hotmail.Com,632-853-067,Paterna,Cancún,playa,2026-06-07,6,2,1535,2026-01-16,yes
+W-0151,Marta Núñez,MARTA.NUNEZ@GMAIL.COM,692600782,Paterna,Egipto,circuito,2025-05-18,12,2,3265,2025-02-07,yes
+W-0255,Joaquín Romero,joaquinromero44@icloud.com,+34 622318019,Alzira,Crucero Mediterráneo,crucero,2025-08-01,10,2,2800,2025-03-24,yes
+W-0279,Rocío Pérez,rperez@hotmail.com,670561812,Sagunto,Escocia,circuito,2024-09-26,10,2,2960,2024-08-15,yes
+W-0035,Sara Pérez,Sara_perez74@gmail.Com,683602380,Valencia,Crucero Fiordos,crucero,2025-08-09,8,5,4960,2025-05-08,yes
+W-0235,David López," david.lopez@outlook.es  ",693796190,Valencia,Crucero Mediterráneo,crucero,2024-06-21,9,2,1620,2024-03-04,no
+W-0356,Víctor Serrano,victor_serrano78@outlook.es,687 203 142,Valencia,Lanzarote,playa,2024-09-17,9,5,4500,2024-09-10,yes
+W-0243,MARCOS GUTIÉRREZ,marcos_gutierrez89@hotmail.com,670275101,Torrent,Tailandia,aventura,2026-06-19,14,5,13300,2025-12-05,yes
+W-0341,Marcos Alonso,marcosalonso20@gmail.com,743-302-364,Valencia,Crucero Fiordos,crucero,2024-08-15,7,4,3975,2024-03-13,yes
+W-0190,"Noelia  Martínez ",noelia.martinez@yahoo.es,629959142,Valencia,Noruega,aventura,2022-04-06,14,2,3250,2022-01-20,yes
+W-0212,Marta Sanchez,marta_sanchez75@icloud.com,632 008 608,Alzira,Crucero Mediterráneo,crucero,2027-08-15,10,2,2120,2026-11-07,yes
+W-0371,Sara Núñez,snunez@gmail.com,+34 720267142,Mislata,Sierra Nevada,nieve,2024-03-26,5,1,785,2023-10-03,yes
+W-0277,ÓSCAR GIL," ogil@yahoo.es  ",682629601,Valencia,Japón,circuito,2026-09-17,11,5,9185,2026-05-10,yes
+W-0259,Clara Álvarez,clara.alvarez@icloud.com,652257177,Burjassot,Sierra Nevada,nieve,2026-02-10,5,1,675,2025-11-17,yes
+W-0200,Sara Jiménez,sarajimenez33@gmail.com,+34 650760864,Castellón,Praga,ciudad,2025-03-13,5,2,1580,2024-11-07,no
+W-0297,David Ramos,David.Ramos@icloud.com,670417537,Valencia,Baqueira,nieve,2025-12-22,5,4,3020,2025-07-24,yes
+W-0229,Nuria Ortega,nuriaortega41@outlook.es,621887459,Valencia,Algarve,playa,2025-08-12,5,1,480,2025-03-26,yes
+W-0217,Joaquín Gil," joaquin_gil76@icloud.com  ",761071425,Burjassot,Nueva York,ciudad,2026-11-13,2,3,580,2026-08-18,yes
+W-0143,Silvia Medina,silvia.medina@hotmail.com,697-751-046,Valencia,Budapest,ciudad,2024-10-09,3,3,1340,2024-08-11,yes
+W-0080,MARCOS MARÍN,marcos_marin80@gmail.com,661541966,Burjassot,Praga,ciudad,2026-11-18,5,4,2040,2026-09-19,yes
+W-0247,Tomás Navarro,Tomas.Navarro@hotmail.com,645336767,Castellón,Egipto,circuito,2025-10-23,11,4,8315,2025-05-05,yes
+W-0284,Raquel Romero,raquel.romero@yahoo.es,761958076,Valencia,Costa Rica,aventura,2026-10-12,7,2,2310,2026-05-27,yes
+W-0303,Raúl Ramírez,raulramirez77@hotmail.com,716522016,Valencia,Baqueira,nieve,2023-03-25,2,1,235,2022-11-18,no
+W-0175,Nuria Romero,nuria_romero78@hotmail.com,610 682 574,Paterna,Ibiza,playa,2025-07-15,9,2,1910,2025-03-02,yes
+W-0298,David Ramos,david.ramos@icloud.com,670417537,Valencia,Budapest,ciudad,2026-10-02,5,4,2680,2026-04-27,yes
+W-0182,Jorge Vazquez,jorgevazquez11@icloud.com,660901448,Paterna,Grecia,circuito,2026-10-20,10,2,3020,2026-08-26,no
+W-0231,LUCÍA SANZ,lucia_sanz93@yahoo.es,659 755 857,Gandia,Menorca,playa,2025-07-06,10,4,4840,2025-05-21,yes
+W-0192,Ana Muñoz," ana.munoz@gmail.com  ",783-333-322,Valencia,Sierra Nevada,nieve,2025-03-10,3,1,385,2024-10-08,no
+W-0273,Clara Moreno,claramoreno18@outlook.es,0034757721584,Valencia,Escocia,circuito,2025-09-26,11,5,8800,2025-06-03,yes
+W-0076,Raúl Ortiz,rortiz@hotmail.com,638-858-664,Burjassot,Perú,aventura,2025-09-16,13,2,2965,2025-04-30,yes
+W-0179,Alba Sanchez,albasanchez97@yahoo.es,669 862 532,Valencia,Ibiza,playa,2026-08-17,7,4,2070,2026-06-29,no
+W-0195,Ines Navarro," ines_navarro73@outlook.es  ",+34 711770234,Gandia,Crucero Caribe,crucero,2024-09-20,9,5,6255,2024-05-17,yes
+W-0230,Nuria Ortega,nuriaortega41@outlook.es,621 887 459,Valencia,Tenerife,playa,2026-08-04,6,1,655,2026-02-25,yes
+W-0178,Sergio Garrido,Sergio_garrido79@gmail.Com,691433051,Castellón,Egipto,circuito,2023-10-03,7,5,6230,2023-08-24,yes
+W-0126,Adrián Ortiz,Adrian_ortiz85@outlook.Es,650748836,Torrent,Andorra,nieve,2026-01-12,4,2,1310,2025-08-23,no
+W-0233,Javier Rubio,javier_rubio81@icloud.com,614099642,Valencia,Japón,circuito,2024-05-06,7,2,1835,2023-11-14,yes
+W-0326,Carlos Navarro,cnavarro@gmail.com,679066956,Valencia,Noruega,aventura,2026-05-17,14,2,4285,2026-02-20,yes
+W-0012,Álvaro Domínguez,alvaro_dominguez80@icloud.com,610 044 831,Castellón,Punta Cana,playa,2025-07-19,9,3,2160,2025-03-03,yes
+W-0181,Jorge Vázquez," jorgevazquez11@icloud.com  ",+34 660901448,Paterna,Grecia,circuito,2025-10-13,10,2,3560,2025-08-22,no
+W-0124,Óscar Castro,Oscar.Castro@gmail.com,638737675,Torrent,Crucero Caribe,crucero,2025-05-28,7,2,1750,2025-04-29,yes
+W-0357,Marcos Ramírez,mramirez@gmail.com,648469668,Torrent,Crucero Mediterráneo,crucero,2023-05-19,8,4,4735,2023-03-25,yes
+W-0113,Iván Castro,,663369233,Alzira,Crucero Fiordos,crucero,2025-09-11,10,5,5600,2025-04-01,no
+W-0070,Sara Martínez," sara.martinez@icloud.com  ",670084148,Castellón,Praga,ciudad,2023-11-25,2,5,1000,2023-06-23,no
+W-0188,Ana García,ana_garcia85@gmail.com,667 949 430,Castellón,Grecia,circuito,2026-05-03,12,5,7860,2026-04-12,yes
+W-0018,Laura Jimenez,laura.jimenez@yahoo.es,0034713965167,Valencia,Budapest,ciudad,2024-10-13,3,1,415,2024-07-30,yes
+W-0249,Lucía Castro,Lucia_castro76@gmail.Com,626646912,Gandia,Escocia,circuito,2023-09-10,9,2,2755,2023-07-02,yes
+W-0244,Andrés Sanz,Andres.Sanz@yahoo.es,672-927-169,Gandia,Japón,circuito,2025-05-14,10,1,1700,2025-05-05,yes
+W-0146,Julia Garrido,julia.garrido@gmail.com,684734849,Valencia,Lanzarote,playa,2026-08-01,10,4,4480,2026-06-14,no
+W-0223,Iván Morales,ivan_morales82@icloud.com,689-704-155,Paterna,Noruega,aventura,2026-05-21,12,4,7630,2026-04-08,no
+W-0291,Miguel Núñez,mnunez@gmail.com,654971687,Castellón,Gran Canaria,playa,2026-06-27,8,4,2270,2026-05-05,yes
+W-0206,Silvia Martín,silvia_martin91@icloud.com,692644800,Valencia,Sierra Nevada,nieve,2026-03-18,6,5,3390,2026-02-04,yes
+W-0344,RAÚL MUÑOZ," rmunoz@gmail.com  ",610-421-927,Valencia,Cancún,playa,2025-09-20,5,1,610,2025-07-19,no
+W-0208,Marta Sánchez,marta_sanchez75@icloud.com,632008608,Alzira,Crucero Caribe,crucero,2023-09-07,8,2,1890,2023-04-08,yes
+W-0292,MARTA MUÑOZ,martamunoz9@gmail.com,+34 655609039,Paterna,Noruega,aventura,2024-09-09,14,1,2270,2024-08-05,yes
+W-0262,Sergio Martín,sergio_martin87@gmail.com,0034657129476,Valencia,Marruecos,aventura,2024-09-14,12,2,4490,2024-05-23,yes
+W-0172,Andrés Jiménez,andres_jimenez99@gmail.com,655811134,Valencia,Algarve,playa,2026-06-03,9,5,5760,2026-04-17,no
+W-0071,"Sara  Martínez ",,670084148,Castellón,Baqueira,nieve,2025-01-18,5,5,3675,2024-07-15,no
+W-0319,Jorge Moreno," jorge_moreno90@gmail.com  ",654667517,Valencia,Roma,ciudad,2026-04-21,4,2,970,2025-12-23,yes
+W-0294,David Ramos,david.ramos@icloud.com,670417537,Valencia,Mallorca,playa,2022-08-06,8,4,3105,2022-02-25,yes
+W-0047,ANA PÉREZ,,686440349,Alzira,Baqueira,nieve,2025-12-05,5,4,2480,2025-09-23,yes
+W-0006,Rocío Sánchez,RSANCHEZWORK@GMAIL.COM,+34 715496426,Burjassot,Crucero Mediterráneo,crucero,2026-06-21,10,3,4440,2026-02-08,yes
+W-0097,Noelia Gómez,,665952184,Valencia,Marruecos,aventura,2025-06-22,10,4,5280,2025-05-15,yes
+W-0296,David Ramos,david.ramos@icloud.com,0034670417537,Valencia,Sierra Nevada,nieve,2024-02-18,5,4,3400,2023-10-06,yes
+W-0177,Cristina Álvarez,Cristina.Alvarez@hotmail.com,786152784,Sagunto,Lisboa,ciudad,2025-12-01,2,4,1080,2025-11-26,no
+W-0335,David Álvarez," david_alvarez83@gmail.com  ",680745057,Castellón,Andorra,nieve,2026-03-23,3,4,1390,2025-11-08,yes
+W-0163,Cristina Ramírez,cristinaramirez63@gmail.com,625 254 622,Valencia,Viena,ciudad,2025-05-25,4,2,1270,2025-02-11,yes
+W-0003,Javier Molina,javier_molinawork94@yahoo.es,714927743,Valencia,Lanzarote,playa,2024-09-07,7,4,3750,2024-08-05,no
+W-0132,Carlos Romero,carlos_romero97@gmail.com,690450191,Valencia,Sierra Nevada,nieve,2024-12-13,4,1,510,2024-09-27,yes
+W-0115,Raquel Serrano,raquelserrano80@gmail.com,773-633-566,Mislata,Ibiza,playa,2024-08-09,5,1,480,2024-04-04,yes
+W-0054,Ines Castro,icastro@outlook.es,791284072,Valencia,Algarve,playa,2024-09-03,6,3,1585,2024-03-24,yes
+W-0213,Marta Morales,mmorales@icloud.com,693761980,Gandia,Italia,circuito,2024-10-07,10,5,8700,2024-05-20,no
+W-0331,ELENA ALONSO,elenaalonso7@yahoo.es,0034689834462,Mislata,Nueva York,ciudad,2024-04-25,5,3,1350,2024-01-30,no
+W-0044,"Ana  Pérez ",anaperez56@gmail.com,686440349,Alzira,Andorra,nieve,2022-12-22,3,4,2125,2022-09-25,yes
+W-0261,Javier Molina,JMOLINA@HOTMAIL.COM,657 608 651,Valencia,Sierra Nevada,nieve,2025-02-20,6,1,680,2024-12-10,yes
+W-0034,Lucia Garcia,luciagarciawork40@gmail.com,0034649564464,Mislata,Roma,ciudad,2026-05-15,4,4,2335,2026-04-11,yes
+W-0054,Ines Castro,icastro@outlook.es,791284072,Valencia,Algarve,playa,2024-09-03,6,3,1585,2024-03-24,yes
+W-0282,Iván Molina," ivan_molina92@gmail.com  ",692-470-235,Gandia,Andorra,nieve,2026-02-01,5,2,1060,2025-12-23,no
+W-0252,Joaquín Romero,joaquinromero44@icloud.com,622318019,Alzira,Crucero Mediterráneo,crucero,2022-08-14,8,1,830,2022-03-29,yes
+W-0271,Alba Castro,acastro@outlook.es,687885058,Burjassot,Perú,aventura,2026-05-05,14,1,1720,2025-12-29,yes
+W-0379,Ana Vázquez,ana_vazquez74@gmail.com,734 647 059,Torrent,Crucero Caribe,crucero,2026-12-26,10,1,900,2026-11-15,yes
+W-0309,Marcos Domínguez,Marcosdominguez90@hotmail.Com,647-157-341,Alzira,Menorca,playa,2025-07-21,7,5,2625,2025-04-20,yes
+W-0214,Marta Morales,mmorales@icloud.com,693761980,Gandia,Turquía,circuito,2025-10-04,8,5,6080,2025-04-24,no
+W-0270,Inés García," igarcia@yahoo.es  ",+34 731379873,Paterna,Noruega,aventura,2022-05-12,14,2,3445,2022-01-30,yes
+W-0027,Marcos Blanco,marcos_blanco77@yahoo.es,658-261-200,Torrent,Berlín,ciudad,2026-12-17,3,1,305,2026-10-13,yes
+W-0240,Marcos Gutiérrez,Marcos_gutierrez89@hotmail.Com,670 275 101,Torrent,Noruega,aventura,2022-09-03,14,5,12740,2022-03-08,yes
+W-0089,Carmen Iglesias,CARMEN_IGLESIAS85@YAHOO.ES,784732267,Castellón,Praga,ciudad,2027-01-11,2,3,800,2026-11-12,no
+W-0150,Irene Morales,irene_morales85@icloud.com,0034675762762,Valencia,Perú,aventura,2026-09-01,9,5,7695,2026-06-03,yes
+W-0074,Paula Nunez,pnunez@yahoo.es,756739426,Valencia,Crucero Caribe,crucero,2024-06-14,7,2,1820,2024-05-04,no
+W-0112,"Iván  Castro "," ivan_castro91@yahoo.es  ",663369233,Alzira,Crucero Fiordos,crucero,2024-09-15,9,5,4500,2024-04-10,no
+W-0184,Raúl Pérez,raulperez33@icloud.com,+34 623528229,Gandia,Andorra,nieve,2022-12-26,5,2,1320,2022-12-17,yes
+W-0209,Marta Sánchez,marta_sanchez75@icloud.com,632008608,Alzira,Crucero Mediterráneo,crucero,2024-06-22,10,2,2720,2024-01-21,yes
+W-0327,Iván Rubio,ivanrubio61@gmail.com,628846216,Valencia,Sierra Nevada,nieve,2022-12-16,6,3,2195,2022-11-07,yes
+W-0257,Clara Álvarez,clara.alvarez@icloud.com,+34 652257177,Burjassot,Escocia,circuito,2024-04-13,11,1,2190,2024-01-26,yes
+W-0173,Paula Garrido," pgarrido@gmail.com  ",661544686,Alzira,Egipto,circuito,2026-10-13,10,4,6680,2026-06-19,no
+W-0276,Oscar Gil,OGIL@YAHOO.ES,682629601,Valencia,Escocia,circuito,2025-09-11,7,5,5810,2025-05-03,yes
+W-0041,Clara Nunez,clara_nunez77@outlook.es,757581589,Gandia,Baqueira,nieve,2025-03-09,4,2,1135,2024-11-05,no
+W-0050,María Torres,mtorres@gmail.com,+34 670550930,Paterna,Japón,circuito,2024-10-02,12,4,6385,2024-09-05,yes
+W-0168,Silvia Ramírez,silvia.ramirez@gmail.com,+34 690252917,Alzira,Lanzarote,playa,2024-08-27,9,4,3060,2024-07-31,yes
+W-0142,David Vázquez,,690 868 299,Gandia,Crucero Caribe,crucero,2024-08-07,10,2,2160,2024-03-20,yes
+W-0198,Carlos Castro,CARLOS_CASTRO86@GMAIL.COM,731269446,Alzira,Creta,playa,2024-08-01,6,4,2015,2024-05-06,yes
+W-0084,Rocío Medina,rocio_medina76@outlook.es,676969307,Gandia,Berlín,ciudad,2026-12-30,3,3,1080,2026-10-31,no
+W-0265,David Marín,david_marin86@gmail.com,693237000,Valencia,Crucero Fiordos,crucero,2022-06-26,10,1,1310,2022-05-07,yes
+W-0189,Sara Alonso," salonso@yahoo.es  ",739247742,Valencia,Lanzarote,playa,2026-07-02,8,1,970,2026-03-18,no
+W-0081,"Hugo  Castro "," hugocastro23@outlook.es  ",639060912,Castellón,Crucero Caribe,crucero,2026-08-02,7,1,835,2026-07-14,no
+W-0007,Nuria Pérez,nuriaperez99@yahoo.es,766297125,Paterna,Crucero Mediterráneo,crucero,2022-05-20,10,5,6950,2022-03-30,yes
+W-0237,Irene Garrido,irene_garrido79@gmail.com,680855053,Torrent,Crucero Mediterráneo,crucero,2026-09-17,7,5,3500,2026-08-12,no
+W-0304,Raúl Ramírez,raulramirez77@hotmail.com,716522016,Valencia,Sierra Nevada,nieve,2024-03-22,5,1,500,2023-11-08,no
+W-0078,"David  Ortiz ",dortiz@gmail.com,722258507,Gandia,Crucero Mediterráneo,crucero,2026-11-15,8,2,1455,2026-10-22,no
+W-0359,Ines Rubio,ines_rubio84@yahoo.es,613969168,Sagunto,Andorra,nieve,2026-01-23,3,4,1680,2025-09-12,yes
+W-0104,Ruben Gutierrez," ruben_gutierrez78@yahoo.es  ",667301480,Paterna,Crucero Fiordos,crucero,2022-09-23,8,2,1630,2022-08-09,yes
+W-0339,Clara Núñez,clara.nunez@gmail.com,625-431-142,Sagunto,Punta Cana,playa,2026-09-01,8,3,2160,2026-05-15,yes
+W-0066,Maria Sanchez,,755226486,Castellón,Gran Canaria,playa,2026-07-06,8,2,1440,2026-05-06,no
+W-0039,Clara Núñez,clara_nunez77@outlook.es,0034757581589,Gandia,Sierra Nevada,nieve,2023-12-04,4,2,1430,2023-08-14,no
+W-0226,Clara Torres," clara_torres77@outlook.es  ",+34 623703472,Valencia,Ámsterdam,ciudad,2025-10-03,4,4,2015,2025-05-21,no
+W-0176,Cristina Álvarez,cristina.alvarez@hotmail.com,786152784,Sagunto,Praga,ciudad,2024-12-04,4,4,2290,2024-10-28,no
+W-0269,Carlos Domínguez,carlos_dominguez80@gmail.com,629616938,Castellón,Tailandia,aventura,2026-05-04,8,2,2895,2025-12-25,no
+W-0199,Carlos Castro,CARLOS_CASTRO86@GMAIL.COM,731269446,Alzira,Marruecos,aventura,2026-04-22,7,4,4650,2026-02-03,yes
+W-0079,Laura Rubio,laura_rubio92@gmail.com,682306089,Valencia,Lanzarote,playa,2027-01-19,7,2,1010,2026-12-03,yes
+W-0049,Ana Perez,anaperez56@gmail.com,686440349,Alzira,Alpes,nieve,2027-12-24,6,5,3270,2026-10-31,yes
+W-0183,Álvaro Morales," alvaro.morales@gmail.com  ",651225576,Castellón,Algarve,playa,2022-07-03,8,2,1840,2022-03-03,yes
+W-0130,Marta Molina,Mmolina@gmail.Com,651617025,Valencia,Ibiza,playa,2026-09-06,9,5,4635,2026-04-27,no
+W-0329,Iván Rubio,ivanrubio61@gmail.com,0034628846216,Valencia,Andorra,nieve,2025-12-07,4,3,1690,2025-10-19,yes
+W-0090,Ines Iglesias,INES.IGLESIAS@YAHOO.ES,+34 687669742,Sagunto,Alpes,nieve,2026-12-07,4,2,1090,2026-10-08,yes
+W-0120,Cristina López,CRISTINA_LOPEZ87@ICLOUD.COM,744298198,Valencia,Islandia,aventura,2024-06-10,13,1,1935,2024-02-13,no
+W-0056,Inés Castro,,791-284-072,Valencia,Japón,circuito,2026-09-06,12,3,5940,2026-03-05,yes
+W-0023,"Irene  Alonso ",irene.alonsowork@outlook.es,665567970,Sagunto,Crucero Caribe,crucero,2026-05-20,10,4,4320,2026-01-03,yes
+W-0043,Paula Romero,PAULA.ROMERO@HOTMAIL.COM,712231517,Valencia,Algarve,playa,2026-12-23,5,4,1820,2026-10-24,no
+W-0020,Laura Jiménez,laura.jimenezwork@outlook.es,0034713965167,Valencia,Lisboa,ciudad,2026-10-02,2,2,410,2026-07-07,yes
+W-0085,Tomás Garrido,tomasgarrido46@hotmail.com,680 032 408,Sagunto,Noruega,aventura,2026-11-03,7,2,2310,2026-09-04,yes
+W-0036,SARA PÉREZ,Saraperezwork62@outlook.Es,+34 683602380,Valencia,Budapest,ciudad,2026-04-07,5,5,3675,2026-01-14,yes
+W-0360,Elena Delgado,elena_delgado85@yahoo.es,681538069,Valencia,Crucero Caribe,crucero,2025-07-21,9,4,5220,2025-04-10,no
+W-0024,Marcos Blanco,Marcos_blanco77@yahoo.Es,658261200,Torrent,Crucero Mediterráneo,crucero,2022-08-07,10,2,2140,2022-05-19,yes
+W-0134,Silvia Delgado," silvia.delgado@icloud.com  ",0034668239010,Castellón,Roma,ciudad,2023-11-12,3,3,1240,2023-08-08,yes
+W-0203,ALBA RAMÍREZ,alba.ramirez@outlook.es,776 076 393,Alzira,Punta Cana,playa,2025-06-05,7,4,3190,2025-04-11,no
+W-0245,Álvaro Sánchez,asanchez@gmail.com,656 303 649,Sagunto,Costa Rica,aventura,2024-10-06,12,2,3050,2024-05-26,no
+W-0016,Sara Gil,Sara.Gil@gmail.com,646477401,Castellón,Ámsterdam,ciudad,2023-04-15,5,4,2220,2022-12-28,yes
+W-0032,Lucía García,luciagarcia78@icloud.com,649564464,Mislata,París,ciudad,2024-05-09,3,4,1330,2024-03-23,yes
+W-0045,Ana Pérez,,+34 686440349,Alzira,Baqueira,nieve,2023-12-13,4,4,2320,2023-10-18,yes
+W-0092,Laura Ortega," laura.ortega@gmail.com  ",787591263,Torrent,Crucero Mediterráneo,crucero,2026-12-17,10,2,2500,2026-10-18,yes
+W-0145,Silvia Medina,silvia.medina@hotmail.com,697-751-046,Valencia,Costa Rica,aventura,2026-06-08,11,3,4950,2026-04-04,yes
+W-0205,Silvia Martín,silvia_martin91@icloud.com,692 644 800,Valencia,Baqueira,nieve,2024-03-14,4,4,2560,2024-02-05,yes
+W-0347,Óscar Garrido,oscargarrido84@icloud.com,+34 677791206,Torrent,Gran Canaria,playa,2024-06-02,6,3,1890,2024-02-06,no
+W-0040,Clara Núñez,,0034757581589,Gandia,Alpes,nieve,2024-12-10,2,2,590,2024-08-26,no
+W-0242,MARCOS GUTIÉRREZ,marcos_gutierrez89@hotmail.com,670275101,Torrent,Noruega,aventura,2024-09-13,10,5,8450,2024-03-08,yes
+W-0234,Adrián Domínguez,adriandominguez13@gmail.com,664351140,Torrent,Japón,circuito,2026-10-02,11,2,4115,2026-04-23,yes
+W-0219,Elena Blanco,elenablanco28@gmail.com,680263475,Sagunto,Cancún,playa,2026-07-01,9,3,3240,2026-03-15,yes
+W-0174,Javier Álvarez,javier.alvarez@yahoo.es,647147198,Burjassot,Crucero Mediterráneo,crucero,2025-06-09,10,3,3000,2024-11-26,yes
+W-0345,ÓSCAR GARRIDO,oscargarrido84@icloud.com,677-791-206,Torrent,Gran Canaria,playa,2022-06-21,7,3,2245,2022-02-26,no
+W-0110,Irene Rubio,irubio@icloud.com,698936082,Sagunto,Ámsterdam,ciudad,2026-04-28,3,6,3005,2026-01-05,yes
+W-0268,RUBÉN ALONSO,ralonso@hotmail.com,762773007,Burjassot,Lisboa,ciudad,2026-12-21,3,3,1465,2026-11-21,no
+W-0346,Óscar Garrido,oscargarrido84@icloud.com,677791206,Torrent,Menorca,playa,2023-06-27,7,3,1975,2023-03-04,no
+W-0321,Hector Vazquez,hector_vazquez84@outlook.es,622-999-499,Valencia,Egipto,circuito,2024-09-25,8,4,4095,2024-04-03,yes
+W-0312,Jorge Jiménez,jorge_jimenez93@gmail.com,0034617409318,Paterna,Andorra,nieve,2022-03-13,6,2,1430,2021-12-07,no
+W-0211,Marta Sánchez,Marta_sanchez75@icloud.Com,632008608,Alzira,Crucero Fiordos,crucero,2026-09-26,9,2,2665,2026-04-29,yes
+W-0187,Raúl Ramos,RAUL.RAMOS@GMAIL.COM,+34 746029851,Valencia,Japón,circuito,2022-10-19,10,4,6400,2022-06-10,yes
+W-0062,Noelia Martínez,noelia_martinez85@gmail.com,672-402-721,Burjassot,Islandia,aventura,2024-10-02,7,2,2185,2024-06-15,yes
+W-0063,"Víctor  Hernández ",victor_hernandez74@gmail.com,617-240-517,Gandia,Noruega,aventura,2023-09-14,12,1,1535,2023-04-22,yes
+W-0033,"Lucía  García "," luciagarcia78@icloud.com  ",0034649564464,Mislata,Andorra,nieve,2025-01-17,4,4,1855,2024-12-07,yes
+W-0318,Iván Ortega," ivanortega20@hotmail.com  ",679128496,Valencia,Mallorca,playa,2023-08-18,7,5,2905,2023-05-14,no
+W-0317,Raúl Garrido,RGARRIDO@ICLOUD.COM,645774407,Burjassot,Egipto,circuito,2024-05-11,9,3,5400,2023-11-03,no
+W-0366,Oscar Jimenez,oscar.jimenez@hotmail.com,633 736 168,Burjassot,Alpes,nieve,2024-02-15,6,2,1670,2023-10-20,yes
+W-0119,Iván Díaz,ivan_diaz72@yahoo.es,788269977,Valencia,Japón,circuito,2026-09-05,12,4,8590,2026-06-21,no
+W-0048,"Ana  Pérez ",,686440349,Alzira,Alpes,nieve,2026-12-03,6,4,2545,2026-09-05,yes
+W-0278,Sergio Romero,sromero@icloud.com,677-813-723,Burjassot,Tailandia,aventura,2026-06-10,13,2,3355,2026-05-06,yes
+W-0166,Clara Núñez," claranunez21@hotmail.com  ",660069091,Mislata,Japón,circuito,2023-10-05,8,4,5055,2023-07-15,no
+W-0248,"Tomás  Navarro ",tomas.navarro@hotmail.com,645336767,Castellón,Baqueira,nieve,2026-02-24,6,4,2470,2025-10-05,yes
+W-0147,Héctor Díaz,hectordiaz59@gmail.com,777361964,Valencia,Sierra Nevada,nieve,2025-02-23,2,4,1430,2024-11-21,yes
+W-0314,Jorge Jiménez,jorge_jimenez93@gmail.com,617409318,Paterna,Tenerife,playa,2025-07-05,9,1,1240,2025-03-24,no
+W-0017,Sara Gil,saragilwork37@yahoo.es,646477401,Castellón,Budapest,ciudad,2024-04-15,4,4,2465,2023-12-02,yes
+W-0123,Silvia Castro,silviacastro33@hotmail.com,791935165,Valencia,Viena,ciudad,2023-03-20,3,2,730,2022-12-27,yes
+W-0227,Clara Torres,CLARA_TORRES77@OUTLOOK.ES,623 703 472,Valencia,París,ciudad,2026-10-09,2,4,1335,2026-06-12,no
+W-0121,Cristina López,CRISTINA_LOPEZ87@ICLOUD.COM,0034744298198,Valencia,Viena,ciudad,2026-11-04,5,1,735,2026-06-22,no
+W-0072,Sara Martínez,,670084148,Castellón,Viena,ciudad,2027-11-18,4,5,2640,2026-10-24,no
+W-0029,Marcos Gómez,marcos.gomezwork@yahoo.es,683052069,Valencia,Grecia,circuito,2026-10-02,11,2,3430,2026-07-05,no
+W-0272,Clara Moreno,claramoreno18@outlook.es,757721584,Valencia,Egipto,circuito,2024-09-19,11,5,9350,2024-05-13,yes
+W-0095,"Raquel  Garrido ",,639-626-090,Alzira,Crucero Caribe,crucero,2026-07-03,9,1,1305,2026-03-10,yes
+W-0351,Iván Torres,itorres@gmail.com,699502583,Valencia,Mallorca,playa,2024-08-07,8,2,1985,2024-06-18,yes
+W-0156,Paula Ortiz,paula.ortiz@hotmail.com,684764058,Sagunto,Costa Rica,aventura,2025-05-19,7,2,2480,2024-12-21,no
+W-0149,"Irene  Morales ",irene_morales85@icloud.com,675 762 762,Valencia,Islandia,aventura,2025-09-18,11,5,7700,2025-07-01,yes
+W-0101,Silvia Núñez,snunez@outlook.es,651 921 549,Valencia,Costa Rica,aventura,2022-09-24,9,4,5365,2022-08-15,yes
+W-0185,Carlos Gutierrez,carlosgutierrez43@yahoo.es,610833344,Alzira,Sierra Nevada,nieve,2024-02-14,4,2,1425,2023-08-26,yes
+W-0159,Sergio Iglesias,Sergio_iglesias96@gmail.Com,685-006-179,Gandia,París,ciudad,2026-03-04,4,4,1775,2025-12-27,yes
+W-0368,Oscar Jimenez,oscar.jimenez@hotmail.com,633-736-168,Burjassot,Sierra Nevada,nieve,2026-02-16,2,3,740,2025-10-05,yes
+W-0225,Clara Torres," clara_torres77@outlook.es  ",623 703 472,Valencia,Budapest,ciudad,2024-04-06,3,4,1970,2023-11-26,no
+W-0308,Marcos Domínguez,marcosdominguez90@hotmail.com,647 157 341,Alzira,Budapest,ciudad,2024-12-12,4,5,2800,2024-09-29,yes
+W-0144,Silvia Medina,,+34 697751046,Valencia,Marruecos,aventura,2025-06-26,10,3,4140,2025-05-17,yes
+W-0292,MARTA MUÑOZ,martamunoz9@gmail.com,+34 655609039,Paterna,Noruega,aventura,2024-09-09,14,1,2270,2024-08-05,yes
+W-0135,Noelia Romero,noeliaromero89@hotmail.com,796685593,Mislata,Lisboa,ciudad,2023-03-23,4,1,555,2022-11-13,yes
+W-0152,Inés Romero,ines.romero@gmail.com,0034780847311,Valencia,Japón,circuito,2025-04-26,9,3,4645,2024-11-17,yes
+W-0055,INÉS CASTRO,ICASTRO@OUTLOOK.ES,0034791284072,Valencia,Menorca,playa,2025-07-24,7,3,2120,2025-02-10,yes
+W-0077,David Vázquez,davidvazquez89@gmail.com,694-134-806,Burjassot,Ibiza,playa,2026-10-30,10,2,2000,2026-08-31,no
+W-0065,María Sánchez,mariasanchez25@yahoo.es,755 226 486,Castellón,Punta Cana,playa,2025-06-28,10,2,2100,2025-05-21,no
+W-0228,NURIA ORTEGA,nuriaortega41@outlook.es,621887459,Valencia,Praga,ciudad,2024-05-06,3,2,760,2023-12-24,yes
+W-0275,Alba Morales,alba_morales87@gmail.com,769938754,Paterna,Creta,playa,2026-07-04,9,2,1330,2025-12-26,yes
+W-0232,Óscar Núñez,onunez@icloud.com,794713690,Valencia,Praga,ciudad,2026-04-08,5,4,2480,2026-03-16,yes
+W-0165,Cristina Ramírez,cristinaramirez63@gmail.com,625-254-622,Valencia,Egipto,circuito,2027-04-19,10,2,3800,2026-11-16,yes
+W-0180,JORGE VÁZQUEZ,jorgevazquez11@icloud.com,660901448,Paterna,Japón,circuito,2024-09-23,12,2,3455,2024-08-20,no
+W-0232,Óscar Núñez,onunez@icloud.com,794713690,Valencia,Praga,ciudad,2026-04-08,5,4,2480,2026-03-16,yes
+W-0202,Joaquin Diaz," joaquin_diaz99@outlook.es  ",675029384,Gandia,Egipto,circuito,2026-10-04,8,5,6920,2026-07-20,no
+W-0001,PABLO JIMÉNEZ,pablo.jimenez@gmail.com,625270850,Valencia,Japón,circuito,2026-11-15,10,2,3760,2026-09-16,no
+W-0288,Miguel Núñez,mnunez@gmail.com,654971687,Castellón,Lanzarote,playa,2023-06-28,6,4,2470,2023-04-11,yes
+W-0155,Pablo Morales,pablo.morales@icloud.com,662 300 812,Valencia,Sierra Nevada,nieve,2026-02-16,2,2,670,2025-12-26,no
+W-0022,Irene Alonso,irene.alonso@outlook.es,0034665567970,Sagunto,Crucero Fiordos,crucero,2025-07-23,7,4,2830,2025-03-17,yes
+W-0220,Alba Rubio,Alba_rubio84@icloud.Com,653637172,Torrent,Crucero Caribe,crucero,2025-05-08,8,2,1855,2025-03-16,no
+W-0086,Irene Hernández,ihernandez@gmail.com,620196168,Torrent,Berlín,ciudad,2024-04-27,4,5,2100,2024-03-28,no
+W-0293,Héctor Rubio,hrubio@icloud.com,0034639272778,Sagunto,Tenerife,playa,2025-08-02,6,2,985,2025-06-17,yes
+W-0025,Marcos Blanco,marcos_blanco77@yahoo.es,0034658261200,Torrent,Crucero Mediterráneo,crucero,2023-08-21,10,1,1060,2023-06-02,yes
+W-0193,Ana Muñoz,ana.munoz@gmail.com,783333322,Valencia,Baqueira,nieve,2026-02-08,4,1,595,2025-09-04,no
+W-0114,Iván Castro,,663369233,Alzira,Costa Rica,aventura,2026-05-20,10,5,8850,2025-12-09,no
+W-0264,Andrés Muñoz,andresmunoz59@gmail.com,734668979,Valencia,Lanzarote,playa,2026-08-12,6,4,2690,2026-03-08,yes
+W-0093,Raquel Garrido,rgarrido@outlook.es,639 626 090,Alzira,Crucero Fiordos,crucero,2024-08-28,7,1,875,2024-05-17,yes
+W-0290,Miguel Núñez,mnunez@gmail.com,654971687,Castellón,Mallorca,playa,2025-06-24,7,4,2295,2025-03-31,yes
+W-0014,Héctor Ruiz,hector_ruiz76@outlook.es,629 417 225,Burjassot,Tailandia,aventura,2026-12-10,10,2,3400,2026-10-11,no
+W-0210,Marta Sanchez,marta_sanchez75@icloud.com,632008608,Alzira,Turquía,circuito,2025-04-17,10,1,1570,2024-11-21,yes
+W-0358,Inés Rubio,ines_rubio84@yahoo.es,+34 613969168,Sagunto,Sierra Nevada,nieve,2024-01-16,2,4,930,2023-09-21,yes
+W-0083,Cristina Gil,cristina_gil99@gmail.com,642855235,Gandia,Grecia,circuito,2025-04-01,10,4,5680,2024-10-30,yes
+W-0137,Víctor Pérez,victor_perez79@icloud.com,621 589 842,Paterna,Islandia,aventura,2025-09-27,14,2,4590,2025-07-28,no
+W-0069,Julia Delgado,juliadelgado97@gmail.com,771 361 456,Valencia,Algarve,playa,2026-12-04,6,2,1510,2026-10-05,yes
+W-0008,Nuria Pérez,nuriaperez99@yahoo.es,766297125,Paterna,Costa Rica,aventura,2023-09-04,11,4,5325,2023-07-19,yes
+W-0005,Rocío Sánchez,Rsanchez@outlook.Es,715496426,Burjassot,Crucero Caribe,crucero,2024-06-18,8,3,3575,2024-01-02,yes
+W-0266,Jorge López,JORGE_LOPEZ90@ICLOUD.COM,0034694089235,Burjassot,Crucero Mediterráneo,crucero,2023-09-12,7,5,5040,2023-05-09,no
+W-0361,Elena Delgado,elena_delgado85@yahoo.es,681-538-069,Valencia,Cancún,playa,2026-07-28,6,4,2665,2026-04-28,no
+W-0373,"Sara  Núñez ",snunez@gmail.com,720267142,Mislata,Sierra Nevada,nieve,2026-03-13,2,1,335,2025-09-12,yes
+W-0250,LUCÍA CASTRO,LUCIA_CASTRO76@GMAIL.COM,0034626646912,Gandia,Italia,circuito,2024-09-13,8,2,2255,2024-08-08,yes
+W-0004,Rocío Sánchez,RSANCHEZ@OUTLOOK.ES,715496426,Burjassot,Italia,circuito,2023-10-21,11,3,5975,2023-06-07,yes
+W-0363,"Jorge  López ",jlopez@hotmail.com,0034666058902,Mislata,Islandia,aventura,2023-06-25,8,2,2575,2023-04-30,yes
+W-0333,ELENA ALONSO,elenaalonso7@yahoo.es,689 834 462,Mislata,Nueva York,ciudad,2026-04-28,5,4,3060,2026-01-24,no
+W-0239,Joaquín Gutiérrez,Joaquingutierrez47@gmail.Com,+34 629944230,Mislata,Japón,circuito,2025-10-18,9,5,8100,2025-07-29,yes
+W-0042,Hugo Martinez,hugomartinez27@icloud.com,649-596-486,Mislata,Marruecos,aventura,2026-11-02,10,2,2420,2026-09-29,no
+W-0169,Silvia Ramírez," silvia.ramirez@gmail.com  ",690252917,Alzira,Punta Cana,playa,2026-08-10,9,4,4210,2026-07-19,yes
+W-0374,SARA NÚÑEZ,snunez@gmail.com,720-267-142,Mislata,Andorra,nieve,2027-03-04,3,1,490,2026-10-29,yes
+W-0091,Silvia Sanz,silviasanz8@hotmail.com,658-540-096,Burjassot,Tenerife,playa,2026-11-15,5,4,1480,2026-09-16,no
+W-0310,JORGE BLANCO,jorge.blanco@outlook.es,664085901,Valencia,Crucero Mediterráneo,crucero,2025-09-09,9,2,2665,2025-06-22,yes
+W-0136,"Noelia  Romero ",,0034796685593,Mislata,Roma,ciudad,2024-03-16,3,2,930,2023-12-07,yes
+W-0196,"Inés  Navarro ",INES_NAVARRO73@OUTLOOK.ES,711770234,Gandia,Lanzarote,playa,2025-06-28,8,5,3560,2025-03-22,yes
+W-0106,Ruben Gutierrez,ruben_gutierrez78@yahoo.es,667301480,Paterna,Crucero Caribe,crucero,2024-06-03,7,2,1640,2024-04-29,yes
+W-0367,Óscar Jiménez,oscar.jimenez@hotmail.com,+34 633736168,Burjassot,Cancún,playa,2025-06-03,7,3,2875,2025-02-16,yes
+W-0127,Nuria Álvarez,nuria.alvarez@hotmail.com,615714091,Torrent,Noruega,aventura,2023-09-12,9,1,1105,2023-03-20,no
+W-0287,Hugo Moreno,hugo_moreno92@outlook.es,659514337,Valencia,Marruecos,aventura,2025-10-13,9,2,2770,2025-05-23,yes
+W-0088,Lucía Serrano,lucia.serrano@icloud.com,652671745,Alzira,París,ciudad,2026-11-15,5,3,1845,2026-09-16,yes
+W-0050,María Torres,mtorres@gmail.com,+34 670550930,Paterna,Japón,circuito,2024-10-02,12,4,6385,2024-09-05,yes
+W-0224,Raul Blanco,rblanco@yahoo.es,0034640154331,Gandia,Sierra Nevada,nieve,2026-01-04,3,4,1595,2025-07-31,yes
+W-0377,Pablo López,PABLO.LOPEZ@GMAIL.COM,626940537,Gandia,Islandia,aventura,2026-05-21,9,1,1550,2026-02-23,yes
+W-0340,Marcos Alonso,Marcosalonso20@gmail.Com,743302364,Valencia,Egipto,circuito,2023-09-06,12,4,8690,2023-04-03,yes
+W-0117,Iván Díaz," ivan_diaz72@yahoo.es  ",788269977,Valencia,Menorca,playa,2024-09-15,6,4,2760,2024-06-07,no
+W-0194,NURIA LÓPEZ,NURIA.LOPEZ@HOTMAIL.COM,694-891-863,Torrent,Costa Rica,aventura,2026-10-10,12,1,1450,2026-05-03,yes
+W-0197,Inés Navarro,Ines_navarro73@outlook.Es,711770234,Gandia,Creta,playa,2026-06-19,9,5,5535,2026-02-23,yes
+W-0151,Marta Núñez,MARTA.NUNEZ@GMAIL.COM,692600782,Paterna,Egipto,circuito,2025-05-18,12,2,3265,2025-02-07,yes
+W-0207,Marta Sánchez,marta_sanchez75@icloud.com,0034632008608,Alzira,Crucero Mediterráneo,crucero,2022-09-01,9,2,1710,2022-04-12,yes
+W-0365,"David  Sánchez ",david_sanchez97@gmail.com,627-427-151,Valencia,Noruega,aventura,2022-09-09,14,5,11340,2022-05-05,yes
+W-0343,Raúl Muñoz,RMUNOZ@GMAIL.COM,0034610421927,Valencia,París,ciudad,2024-12-04,3,1,385,2024-09-29,no
+W-0370,Sara Núñez,snunez@gmail.com,+34 720267142,Mislata,Noruega,aventura,2022-10-07,10,1,1310,2022-04-28,yes
+W-0170,Andrés Jiménez,ANDRES_JIMENEZ99@GMAIL.COM,655811134,Valencia,Lisboa,ciudad,2024-11-10,4,5,3260,2024-09-17,no
+W-0011,Álvaro Domínguez,alvaro_dominguez80@icloud.com,610044831,Castellón,Gran Canaria,playa,2024-07-04,6,3,1890,2024-02-03,yes
+W-0320,NURIA ROMERO,nromero@hotmail.com,655289826,Gandia,Budapest,ciudad,2023-12-01,5,1,500,2023-09-14,no
+W-0323,Jorge Serrano,Jorge.Serrano@gmail.com,662-440-718,Paterna,Crucero Mediterráneo,crucero,2024-06-13,10,1,1260,2024-02-22,no
+W-0342,Rubén Molina,rubenmolina83@yahoo.es,732298393,Torrent,Grecia,circuito,2025-10-28,11,4,6115,2025-09-19,no
+W-0015,Hugo López,hlopez@outlook.es,626940537,Gandia,Baqueira,nieve,2026-11-23,5,4,2000,2026-09-24,yes
+W-0218,Julia Hernández,julia_hernandez95@gmail.com,725057674,Paterna,Perú,aventura,2026-10-11,8,4,4800,2026-08-06,yes
+W-0337,Clara Nunez,clara.nunez@gmail.com,625431142,Sagunto,Crucero Mediterráneo,crucero,2024-09-08,10,2,1800,2024-05-22,yes
+W-0256,Joaquín Romero,joaquinromero44@icloud.com,622-318-019,Alzira,Crucero Caribe,crucero,2026-06-21,9,1,810,2026-02-10,yes
+W-0087,Inés Ramos,ines.ramos@gmail.com,+34 651723247,Valencia,Crucero Fiordos,crucero,2027-01-02,8,4,4160,2026-11-03,yes
+W-0141,DAVID VÁZQUEZ," davidvazquez99@gmail.com  ",0034690868299,Gandia,Crucero Caribe,crucero,2022-08-11,9,2,2250,2022-03-17,yes
+W-0236,IRENE GARRIDO,irene_garrido79@gmail.com,680855053,Torrent,Crucero Fiordos,crucero,2025-09-07,8,5,5040,2025-07-24,no
+W-0295,David Ramos,david.ramos@icloud.com,670417537,Valencia,Andorra,nieve,2023-12-15,3,4,1235,2023-07-14,yes
+W-0289,Miguel Núñez,mnunez@gmail.com,654971687,Castellón,Ámsterdam,ciudad,2024-04-27,5,4,3400,2024-02-10,yes
+W-0061,Alvaro Hernandez,alvaro.hernandez@gmail.com,+34 696855377,Burjassot,Tenerife,playa,2026-08-09,8,4,2465,2026-02-27,no
+W-0348,Óscar Garrido,Oscargarrido84@icloud.Com,677791206,Torrent,Menorca,playa,2025-06-06,6,3,2270,2025-02-19,no
+W-0258,"Clara  Álvarez ",clara.alvarez@icloud.com,652-257-177,Burjassot,Baqueira,nieve,2025-02-08,3,1,365,2024-11-14,yes
+W-0140,Ana Navarro,ana_navarro88@yahoo.es,0034644092851,Valencia,Crucero Fiordos,crucero,2026-05-20,10,3,4230,2026-04-22,yes
+W-0324,Jorge Serrano,jorge.serrano@gmail.com,662440718,Paterna,Crucero Fiordos,crucero,2026-06-27,7,1,770,2026-03-20,no
+W-0210,Marta Sanchez,marta_sanchez75@icloud.com,632008608,Alzira,Turquía,circuito,2025-04-17,10,1,1570,2024-11-21,yes
+W-0021,Carmen Jimenez,carmen_jimenez79@icloud.com,632853067,Paterna,Lanzarote,playa,2026-12-22,8,3,2690,2026-12-02,yes
+W-0031,Iván Rubio,Ivanrubiowork87@gmail.Com,+34 638727965,Valencia,Turquía,circuito,2026-05-27,11,2,3500,2026-05-13,yes
+W-0334,David Álvarez,David_alvarez83@gmail.Com,680745057,Castellón,Alpes,nieve,2022-03-07,3,4,2050,2021-11-05,yes
+W-0060,Álvaro Hernández,,696855377,Burjassot,Algarve,playa,2025-08-07,9,4,2735,2025-03-03,no
+W-0254,Joaquin Romero,joaquinromero44@icloud.com,622-318-019,Alzira,Crucero Caribe,crucero,2024-05-28,9,2,1745,2024-01-05,yes
+W-0364,Nuria Díaz,ndiaz@yahoo.es,0034658364722,Torrent,Mallorca,playa,2026-09-23,10,2,2740,2026-08-12,no
+W-0200,Sara Jiménez,sarajimenez33@gmail.com,+34 650760864,Castellón,Praga,ciudad,2025-03-13,5,2,1580,2024-11-07,no
+W-0186,Carlos Gutiérrez,carlosgutierrez43@yahoo.es,0034610833344,Alzira,Alpes,nieve,2026-01-14,4,2,855,2025-07-05,yes
+W-0349,Marcos Gil,mgil@yahoo.es,636026685,Valencia,Turquía,circuito,2026-04-01,12,2,4535,2025-12-24,yes
+W-0251,Lucia Castro,lucia_castro76@gmail.com,626-646-912,Gandia,Escocia,circuito,2025-09-02,9,2,2340,2025-07-27,yes
+W-0164,Cristina Ramírez,cristinaramirez63@gmail.com,625-254-622,Valencia,Grecia,circuito,2026-04-24,10,2,2400,2026-01-11,yes
+W-0301,LAURA ÁLVAREZ,laura.alvarez@gmail.com,640 186 491,Valencia,Lisboa,ciudad,2024-10-23,4,3,1190,2024-06-23,yes
+W-0215,Marta Morales,mmorales@icloud.com,+34 693761980,Gandia,Italia,circuito,2026-10-19,12,5,8820,2026-05-03,no
+W-0139,"Inés  Morales ",inesmorales94@outlook.es,634548810,Burjassot,Tenerife,playa,2024-06-07,8,2,1345,2024-05-03,yes
+W-0096,Noelia Gómez,noeliagomez78@hotmail.com,665-952-184,Valencia,Islandia,aventura,2022-06-05,11,4,7215,2022-04-29,yes
+W-0026,Marcos Blanco,MARCOS_BLANCO77@YAHOO.ES,+34 658261200,Torrent,Tailandia,aventura,2025-10-20,7,1,1105,2025-08-31,yes
+W-0336,VÍCTOR RUIZ,victorruiz84@outlook.es,670 739 931,Alzira,Algarve,playa,2026-07-26,9,4,3275,2026-06-01,no
+W-0010,Nuria Pérez,NURIA.PEREZWORK@ICLOUD.COM,0034766297125,Paterna,Crucero Caribe,crucero,2026-05-02,7,4,4145,2026-02-07,yes
+W-0238,Carmen Álvarez,carmenalvarez99@gmail.com,633294094,Alzira,Roma,ciudad,2026-04-10,2,3,690,2026-01-08,yes
+W-0353,Silvia Hernández,silviahernandez8@yahoo.es,778989090,Paterna,Berlín,ciudad,2025-10-10,5,4,2860,2025-09-02,no
+W-0332,Elena Alonso,elenaalonso7@yahoo.es,689834462,Mislata,Budapest,ciudad,2025-04-26,4,3,1260,2025-01-19,no
+W-0267,Álvaro Gutiérrez,alvaro_gutierrez82@yahoo.es,0034754168367,Paterna,Andorra,nieve,2026-03-07,5,2,1230,2025-10-03,yes
+W-0158,"Inés  Martínez ",inesmartinez50@gmail.com,622291075,Sagunto,Lanzarote,playa,2026-06-08,7,2,1805,2026-02-09,yes
+W-0355,Víctor Serrano,victor_serrano78@outlook.es,687203142,Valencia,Lanzarote,playa,2023-09-13,6,4,2690,2023-08-16,yes
+W-0375,Raúl Jiménez,RJIMENEZ@HOTMAIL.COM,625 270 850,Valencia,Tenerife,playa,2026-09-24,7,1,825,2026-08-13,no
+W-0105,RUBÉN GUTIÉRREZ,,667 301 480,Paterna,Crucero Mediterráneo,crucero,2023-09-24,10,2,2300,2023-08-31,yes
+W-0307,MARCOS DOMÍNGUEZ,marcosdominguez90@hotmail.com,0034647157341,Alzira,Cancún,playa,2023-07-18,5,6,3270,2023-04-28,yes
+W-0263,"Inés  Ramírez ",inesramirez91@gmail.com,621996344,Alzira,Grecia,circuito,2024-05-09,9,3,5345,2024-05-06,yes
+W-0281,"Iván  Molina ",ivan_molina92@gmail.com,692470235,Gandia,Baqueira,nieve,2025-03-20,2,2,590,2025-02-23,no
+W-0148,Irene Morales,irene_morales85@icloud.com,675762762,Valencia,Perú,aventura,2024-09-26,14,5,8680,2024-06-21,yes
+W-0376,"Adrián  Ruiz ",Adrian_ruiz74@hotmail.Com,629-417-225,Burjassot,Marruecos,aventura,2026-07-18,8,4,4065,2026-02-20,no
+W-0285,Ines Lopez,ineslopez95@gmail.com,774436627,Burjassot,Budapest,ciudad,2024-03-15,4,1,630,2023-12-06,yes
+W-0372,Sara Núñez,snunez@gmail.com,720-267-142,Mislata,Sierra Nevada,nieve,2025-03-02,5,1,625,2024-08-26,yes
+W-0171,Andrés Jiménez,Andres_jimenez99@gmail.Com,655 811 134,Valencia,Costa Rica,aventura,2025-06-09,14,5,8330,2025-05-05,no
+W-0161,Cristina Ramírez,cristinaramirez63@gmail.com,+34 625254622,Valencia,Italia,circuito,2023-04-04,8,2,3200,2022-12-26,yes
+W-0369,Sara Díaz,sara.diaz@hotmail.com,763870321,Paterna,Lisboa,ciudad,2026-05-07,5,3,1785,2026-02-20,no
+W-0167,Carlos Alonso,carlos.alonso@gmail.com,773518131,Sagunto,Lanzarote,playa,2026-07-23,10,1,710,2026-02-12,no
+W-0046,Ana Perez,ANAPEREZ56@GMAIL.COM,686440349,Alzira,Andorra,nieve,2024-12-07,3,3,1460,2024-10-15,yes
+W-0274,Jorge Serrano,jserrano@outlook.es,784457670,Valencia,Tenerife,playa,2023-07-19,6,2,1010,2023-02-13,no
+W-0160,"Cristina  Ramírez ",cristinaramirez63@gmail.com,0034625254622,Valencia,Japón,circuito,2022-05-09,8,2,3090,2022-01-19,yes
+W-0098,Noelia Gómez,,665 952 184,Valencia,Marruecos,aventura,2026-06-01,14,3,4620,2026-05-29,yes
+W-0138,Sara Moreno,sara.moreno@yahoo.es,685533497,Burjassot,Crucero Caribe,crucero,2026-09-05,7,3,2920,2026-06-08,yes
+W-0129,Elena Martín,elena_martin90@gmail.com,677189829,Valencia,Lanzarote,playa,2025-09-06,10,4,3440,2025-07-19,yes
+W-0157,Paula Ortiz,paula.ortiz@hotmail.com,684 764 058,Sagunto,Noruega,aventura,2026-05-15,9,1,1370,2025-11-23,no
+W-0002,Javier Molina,jmolina@yahoo.es,714927743,Valencia,Tenerife,playa,2023-09-13,5,4,1700,2023-09-10,no
+W-0053,Laura Martínez,,668703988,Mislata,Egipto,circuito,2026-10-13,9,1,1195,2026-07-10,yes
+W-0162,Cristina Ramírez,cristinaramirez63@gmail.com,+34 625254622,Valencia,Escocia,circuito,2024-04-20,8,1,1430,2024-01-28,yes
+W-0210,Marta Sanchez,marta_sanchez75@icloud.com,632008608,Alzira,Turquía,circuito,2025-04-17,10,1,1570,2024-11-21,yes
+W-0118,Iván Díaz,,788269977,Valencia,Perú,aventura,2025-05-03,12,4,7920,2025-02-06,no
+W-0330,Iván Rubio,ivanrubio61@gmail.com,628-846-216,Valencia,Crucero Fiordos,crucero,2026-08-05,10,3,3060,2026-06-21,yes
+W-0075,Raul Ortiz,rortiz@hotmail.com,+34 638858664,Burjassot,Noruega,aventura,2024-09-28,11,2,3720,2024-06-15,yes
+W-0073,Paula Núñez," pnunez@yahoo.es  ",0034756739426,Valencia,Mallorca,playa,2023-06-08,8,2,2160,2023-05-03,no
+W-0030,Nuria Vázquez,nvazquez@icloud.com,734647059,Torrent,Alpes,nieve,2026-12-10,6,4,4150,2026-10-31,yes
+W-0013,Álvaro Domínguez,alvaro_dominguezwork95@gmail.com,610044831,Castellón,Menorca,playa,2026-07-28,7,3,1890,2026-03-27,yes
+W-0037,Oscar Ruiz,oscar_ruiz87@outlook.es,632576134,Sagunto,Marruecos,aventura,2026-11-21,13,2,2885,2026-10-22,no
+W-0241,Marcos Gutiérrez,marcos_gutierrez89@hotmail.com,670275101,Torrent,Noruega,aventura,2023-09-06,8,4,5535,2023-03-05,yes
+W-0299,Javier Molina,javier_molina75@yahoo.es,787400333,Castellón,Mallorca,playa,2026-08-07,8,1,695,2026-06-08,no
+W-0131,"Rocío  Rubio ",ROCIO.RUBIO@YAHOO.ES,686 176 166,Valencia,Tailandia,aventura,2026-06-13,12,2,4270,2026-03-24,no
+W-0306,Raúl Ramírez,raulramirez77@hotmail.com,716522016,Valencia,Alpes,nieve,2027-03-06,4,1,430,2026-11-14,no
+W-0338,Clara Núñez,clara.nunez@gmail.com,625431142,Sagunto,Berlín,ciudad,2025-04-20,5,3,1380,2024-12-29,yes
+W-0313,JORGE JIMÉNEZ,jorge_jimenez93@gmail.com,617409318,Paterna,Alpes,nieve,2023-03-13,3,2,800,2022-11-16,no
+W-0319,Jorge Moreno," jorge_moreno90@gmail.com  ",654667517,Valencia,Roma,ciudad,2026-04-21,4,2,970,2025-12-23,yes
+W-0363,"Jorge  López ",jlopez@hotmail.com,0034666058902,Mislata,Islandia,aventura,2023-06-25,8,2,2575,2023-04-30,yes
+W-0099,Sergio Núñez," sergio_nunez83@yahoo.es  ",698411748,Mislata,Italia,circuito,2026-04-02,12,1,1825,2026-01-04,yes
+W-0216,Álvaro Domínguez,alvaro_dominguez94@outlook.es,758 870 593,Valencia,Italia,circuito,2025-05-28,10,4,6480,2025-04-08,yes
+W-0268,RUBÉN ALONSO,ralonso@hotmail.com,762773007,Burjassot,Lisboa,ciudad,2026-12-21,3,3,1465,2026-11-21,no
+W-0052,Laura Martínez,Laura.Martinez@gmail.com,668703988,Mislata,Egipto,circuito,2024-10-04,8,1,1370,2024-07-11,yes
+W-0116,Víctor Morales,vmorales@gmail.com,749955355,Mislata,Creta,playa,2026-09-06,6,2,1105,2026-07-17,yes
+W-0057,Álvaro Hernández,alvaro.hernandez@gmail.com,696-855-377,Burjassot,Algarve,playa,2022-08-10,5,4,2240,2022-03-27,no
+W-0260,Marta Blanco,MBLANCO@GMAIL.COM,792751309,Paterna,Sierra Nevada,nieve,2024-03-10,2,2,470,2023-09-09,no
+W-0286,Inés López,ineslopez95@gmail.com,0034774436627,Burjassot,Roma,ciudad,2026-05-21,2,1,290,2026-02-20,yes
+W-0204,Sergio Romero,sergio_romero87@outlook.es,0034698758727,Torrent,Grecia,circuito,2026-05-01,11,2,3695,2026-01-04,no
+W-0221,Hector Blanco,hectorblanco95@outlook.es,634791522,Torrent,Baqueira,nieve,2024-12-15,5,3,2460,2024-08-08,no
+W-0019,Laura Jiménez,laura.jimenez@yahoo.es,713-965-167,Valencia,París,ciudad,2025-05-02,5,2,1530,2025-02-08,yes
+W-0154,Pablo Morales,pablo.morales@icloud.com,662300812,Valencia,Andorra,nieve,2025-03-06,2,2,570,2025-01-19,no
+W-0108,Irene Rubio,irubio@icloud.com,698-936-082,Sagunto,Crucero Fiordos,crucero,2024-06-07,10,4,5760,2024-03-16,yes
+W-0111,Paula Iglesias,Paula_iglesias81@hotmail.Com,780 595 343,Mislata,Ámsterdam,ciudad,2025-05-11,5,4,2060,2025-03-19,yes
+W-0038,Clara Núñez,clara_nunez77@outlook.es,757581589,Gandia,Londres,ciudad,2022-12-03,3,2,600,2022-08-01,no
+W-0191,Noelia Martinez,noelia.martinez@yahoo.es,0034629959142,Valencia,Noruega,aventura,2024-04-03,12,2,4415,2024-01-17,yes
+W-0059,Álvaro Hernández,,696855377,Burjassot,Ibiza,playa,2024-08-07,6,4,2615,2024-04-05,no
+W-0322,Héctor Vázquez,hector_vazquez84@outlook.es,622999499,Valencia,Andorra,nieve,2025-03-11,3,4,1790,2024-08-31,yes
+W-0222,Héctor Blanco,Hectorblanco95@outlook.Es,634791522,Torrent,Alpes,nieve,2026-12-18,2,3,685,2026-07-29,no
+W-0224,Raul Blanco,rblanco@yahoo.es,0034640154331,Gandia,Sierra Nevada,nieve,2026-01-04,3,4,1595,2025-07-31,yes
+W-0107,Rubén Gutiérrez,,667301480,Paterna,Crucero Caribe,crucero,2025-09-25,9,2,1910,2025-08-16,yes
+W-0350,Iván Torres,itorres@gmail.com,+34 699502583,Valencia,Crucero Fiordos,crucero,2023-06-11,10,3,2850,2023-05-04,yes
