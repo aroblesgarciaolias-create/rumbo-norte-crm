@@ -1,30 +1,36 @@
 # AI log
 
-Tool used: Claude (claude.ai), for explanations, the data generator, the SQL, the app code and first drafts of these documents. Every number in the README was checked with `scripts/check-resolution.mjs`, not taken from the AI.
+**Tool used:** Claude (claude.ai), for the whole project. I had never built a CRM or written code. I used it as a tutor first and as a builder second: I did not let it build anything until I understood what was going to be built.
 
-## What I asked for and got straight away
+## How I worked with it
 
-- Explanations of what a CRM is for, from zero, and of each table in the model (why `contact_source_link` exists, why the email is not the key).
-- The Next.js screens, the CSV export, the segment builder with a live count.
-- A data generator that injects defects on purpose and writes down how many of each.
+1. **Understanding before building.** Before any code, I asked it to explain every table of the model one at a time (the link table, the interactions, the segments) until I could say in my own words what each one is for. I asked it to explain in Spanish, from zero, step by step.
+2. **Design on paper.** We went through Phase 0 together. The questions were the guide's; the answers were my decisions (below).
+3. **Building.** The AI wrote the data generator, the SQL and the screens. I created the accounts (GitHub, Supabase, Vercel), ran the SQL in Supabase, set the environment variables and published the app myself, following its instructions click by click.
+4. **Checking.** The AI checked the published pages it could read. The live count in the segment builder needs a real browser, so I tested it myself (it changes as you tick boxes). Every number in the README comes from `scripts/check-resolution.mjs` and the live app, not from the chat.
 
-## What it got confidently wrong, and how I noticed
+## What I decided
 
-- **Its first business proposal did not fit the brief.** It suggested a large travel agency with a loyalty programme and tiers. The brief asks for something small enough to hold in your head and says three things done properly beat eight done badly. We dropped the loyalty programme.
-- **A newsletter subscriber who later booked in the office with a new phone was never queued for review.** The first version of the resolution looked fine and reported its counts with confidence. Comparing every contact with the generator's answer key showed people split in two who should have been in the review queue. The cause: the newsletter only asks for a first name, so the record said "hugo" and the office row said "hugo castro", and pass 4 compares full names. Fix: a first name alone is upgraded to a full name with the same first name when one arrives. Review-queue rows went from 10 to 15.
-- **The test data did not add up.** The generator picked the "homonym" people from customers who had already been given a second email or a family phone, so two defects landed on the same person and the counts could not be traced. Found in the same reconciliation; fixed by giving each defect its own people.
-- **It assumed an older Next.js.** Version 16 turns on a new caching model by default that the first code did not follow; switched it off and made every page read live data.
+- **The business.** A travel agency, one of the options my teacher suggested in class, because the same customer comes back every year and books through several channels (web, office, phone). We kept it small, as the brief asks.
+- **What a customer is.** The person who books and pays, not the household. The AI laid out both options; I went with the simpler one because it is easier to get right, and travellers stay as a number on each booking.
+- **Only what the brief asks for.** I had asked for everything in a Word document; then I decided that if the brief does not ask for it, we do not make it, so the deliverables live in this repository. Same for extra triggers: the brief asks for one, so we did one properly.
+- **18 months for "lapsed"**, because people travel once a year: with 12 we would call someone lost who simply has not booked this summer.
+- **Pass 3 is flagged, pass 4 never merges.** In a travel agency a family often shares one phone, and two "Ana Pérez" in Alzira are not the same person.
+- **The export carries only five fields.** A campaign does not need phones, cities or spend.
 
-## What I decided or fixed myself
+## What it got confidently wrong, and how it was caught
 
-- What a customer is: the person who books and pays, not the household (simpler to get right; travellers are a number on the booking).
-- 18 months, not 12, for "lapsed", because people travel once a year.
-- Pass 3 is flagged and not trusted: in a travel agency families share one phone. The answer key confirms it: the 5 contacts that wrongly mix two people all come from pass 3.
-- Pass 4 never merges: two "Ana Pérez" in Alzira are not evidence of one person.
-- The export only carries the five fields a campaign needs.
+- **Its first business proposal did not fit the brief.** It suggested a large agency with a loyalty programme with tiers. Once the brief was on the table it was clear that was too much: we dropped the loyalty programme.
+- **The identity resolution missed people and still reported its counts confidently.** The newsletter only asks for a first name, so a subscriber who later booked in the office with a new phone was stored as "hugo" and never compared with "hugo castro". This was caught by comparing every contact with the generator's answer key instead of trusting the counts. Fix: a first name alone is upgraded to a full name when one arrives. Review-queue rows went from 10 to 15.
+- **The test data did not add up.** The generator put two defects on the same invented people, so the counts could not be traced. Same reconciliation, same fix: each defect gets its own people.
+- **It assumed an older version of Next.js** and its first code did not follow version 16's default caching.
+
+## Questions I asked that changed my understanding
+
+- *"Why does the builder show 216 and not 359 with no filters?"* Because consent is applied inside every query and cannot be switched off: 216 is the ceiling of any email audience. That became the number I explain in the video.
+- *"Is a segment a list?"* No, it is a saved rule that runs again every time it is opened.
+- *"Is the trigger the action the video asks for?"* No: the video asks for one decision (the identity rule) and one number from the quality panel.
 
 ## One thing I understand now that I did not before
 
-The hard part of a CRM is not storing customers but deciding who is the same customer, and writing that decision down. Leaving a person split is fixable later; mixing two people silently corrupts both histories. That is why the link table and the review queue matter more than the screens.
-
-_(Draft: rewrite in your own words before handing in.)_
+The hard part of a CRM is not storing customers but deciding who is the same customer, and writing that decision down. Leaving a person split can be fixed later; mixing two people silently corrupts both histories. That is why the link table and the review queue matter more than the screens.
